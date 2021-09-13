@@ -25,7 +25,7 @@ Enabling this will create Woocommerce Catgories for your FINCON GROUPS and assig
 The FINCON stock locations you would like to use on the website. Comma separated - can be multiple. 
 
 #### Initial Product Import Batch Size 
-How many items to loop through from the API when doing initial imports. Depending on your hosting this number may need to be lowered to prevent unforseen timeouts.
+How many items to loop through from the API when doing imports. Depending on your hosting this number may need to be lowered to prevent unforseen timeouts.
 
 #### Price structure
 The FINCON price structure (1 - 6) you would like assigned to your products.
