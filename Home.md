@@ -20,11 +20,10 @@ Connects your [Fincon](https://fincon.co.za/) accounting system JSON API to Wooc
 
 ### Features
 - Sync products from Fincon to Woocommerce
-- Update stock levels and pricing automatically from Fincon
-- Adding a product to your cart on Woocommerce performs a live stock check to your Fincon
 - Sync your Debtors from Fincon to Woocommerce
-- Assign Guest orders to Specific Fincon Debtor Account
+- Update stock levels and pricing automatically from Fincon
+- Live stock checks on add to cart and checkout
 - Create Woocommerce orders as Sales Orders in Fincon
-- Automated emails if the Fincon connection is lost
+- Automated emails notifications
 
 Developed and Maintained by [Kri8it](https://kri8it.com/).
