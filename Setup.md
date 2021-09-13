@@ -6,6 +6,6 @@
 - The Data Username
 - The Data Password
 
-### Other information you will need:
+### Other information you will need
 - The SKU that will be used for COUPONS
 - The SKU that will be used for SHIPPING
