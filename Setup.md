@@ -1,3 +1,7 @@
+You will initially need to download and upload/install this plugin on your woocommerce website.
+
+Once installed it will pick up future updates automatically.
+
 ### Settings Location
 The settings for the plugin are located with the rest of the woocommerce settings. You can get there by navigating in your wordpress admin menu from Woocommerce -> Settings and then clicking on the *FINCON SETTINGS* Tab
 
