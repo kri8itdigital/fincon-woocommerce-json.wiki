@@ -1,5 +1,5 @@
 ### Current Version: 2.0.5
-Connects your [Fincon](https://fincon.co.za/) accounting system JSON API to Woocommerce.
+Connects your [Fincon](https://fincon.co.za/){:target="_blank"} accounting system JSON API to Woocommerce.
 
 ### Software
 - Wordpress [tested up to **5.7**]
