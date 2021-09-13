@@ -1,4 +1,4 @@
-### To connect the plugin you will require the following information:
+### To connect the plugin you will require the following information
 - The URL at which your Fincon JSON API is located. [This should be an always on and always available connection.]
 - Your Authorisation Username
 - Your Authorisation Password
