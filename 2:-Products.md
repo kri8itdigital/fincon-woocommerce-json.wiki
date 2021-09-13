@@ -1,6 +1,6 @@
 ### Product Settings and information
 
-01. Sync Stock: Would you like to sync your stock from FINCON
+01. Sync Stock:<br/>Would you like to sync your stock from FINCON
 02. Validate Stock When Added To Cart
 03. Validate Stock At Cart/Checkout
 04. Sync Product Images
