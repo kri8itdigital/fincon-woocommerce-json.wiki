@@ -14,7 +14,7 @@ Connects your [Fincon](https://fincon.co.za/) accounting system JSON API to Wooc
 - PHP CURL
 - PHP imagemagick
 
-### Features:
+### Features
 - Sync products from Fincon to Woocommerce
 - Update stock levels and pricing automatically from Fincon
 - Adding a product to your cart on Woocommerce performs a live stock check to your Fincon
