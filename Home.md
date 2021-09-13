@@ -1,10 +1,18 @@
 ### Current Version: 2.0.5
 Connects your [Fincon](https://fincon.co.za/) accounting system JSON API to Woocommerce.
 
-### Requirements
+### Software
 - Wordpress [tested up to **5.7**]
 - Woocommerce [tested up to **5.1.0**]
 - Fincon JSON API
+
+### Hosting Requirements
+- PHP 7.4 or greater
+- MySQL 5.6 or greater OR MariaDB 10.1 or greater
+- Nginx or Apache with mod_rewrite module
+- HTTPS support
+- PHP CURL
+- PHP imagemagick
 
 ### Features:
 - Sync products from Fincon to Woocommerce
