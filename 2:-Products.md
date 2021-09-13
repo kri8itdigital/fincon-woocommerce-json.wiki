@@ -10,8 +10,10 @@ If enabled - does a live check to see if there is stock available before adding 
 If enabled - on the checkout page - does a live stock check for all products that are to be purchased. It will remove the items that are no longer available and display a message. Only works if the item is _*NOT*_ allowed for back order.
 
 #### Sync Product Images
+Creates and assigns the FINCON image to a product if it has one available on FINCON.
 
 #### Exclude Stock Assigned to Sales Orders when calculating stock
+Excludes Sales Order stock and only includes InStock when doing stock calculations.
 
 #### Sync Fincon Categories to Woocommerce Categories
 Enabling this will create Woocommerce Catgories for your FINCON CATEGORIES and assign the product to them.
@@ -23,6 +25,7 @@ Enabling this will create Woocommerce Catgories for your FINCON GROUPS and assig
 The FINCON stock locations you would like to use on the website. Comma separated - can be multiple. 
 
 #### Initial Product Import Batch Size 
+How many items to loop through from the API when doing initial imports. Depending on your hosting this number may need to be lowered to prevent unforseen timeouts.
 
 #### Price structure
 The FINCON price structure (1 - 6) you would like assigned to your products.
