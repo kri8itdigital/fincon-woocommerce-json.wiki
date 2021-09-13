@@ -24,6 +24,6 @@ Connects your [Fincon](https://fincon.co.za/) accounting system JSON API to Wooc
 - Update stock levels and pricing automatically from Fincon
 - Live stock checks on add to cart and checkout
 - Create Woocommerce orders as Sales Orders in Fincon
-- Automated emails notifications
+- Automated email notifications
 
 Developed and Maintained by [Kri8it](https://kri8it.com/).
