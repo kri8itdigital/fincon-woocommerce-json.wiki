@@ -34,5 +34,7 @@ The FINCON price structure (1 - 6) you would like assigned to your products.
 The status of new products when they are imported - Draft or Published. Draft will hide them from the front end and allow you to add/edit content before publishing.
 
 #### Fincon Delivery SKU 
+The SKU for the delivery option to be assigned to the SALES ORDER in FINCON
 
 #### Fincon Coupon SKU 
+The SKU for any coupon used to be assigned to the SALES ORDER in FINCON
