@@ -1,6 +1,6 @@
 ### Product Settings and information
 
-[#f03c15]#### Sync Stock
+#### [#f03c15]Sync Stock
 Would you like to sync your stock from FINCON
 
 #### Validate Stock When Added To Cart
