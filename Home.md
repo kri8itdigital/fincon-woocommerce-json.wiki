@@ -12,23 +12,11 @@ Connects your [Fincon](https://fincon.co.za/) accounting system JSON API to Wooc
 - Nginx or Apache with mod_rewrite module
 - HTTPS support
 
-### Required PHP Modules
-*curl – Performs remote request operations.
-*dom – Used to validate Text Widget content and to automatically configure IIS7+.
-*exif – Works with metadata stored in images.
-fileinfo – Used to detect mimetype of file uploads.
-hash – Used for hashing, including passwords and update packages.
-imagick – Provides better image quality for media uploads. See WP_Image_Editor for details. Smarter image resizing (for smaller images) and PDF thumbnail support, when Ghost Script is also available.
-json – Used for communications with other servers.
-mbstring – Used to properly handle UTF8 text.
-mysqli – Connects to MySQL for database interactions.
-openssl – Permits SSL-based connections to other hosts.
-pcre – Increases performance of pattern matching in code searches.
-sodium – Validates Signatures and provides securely random bytes.
-xml – Used for XML parsing, such as from a third-party site.
-zip – Used for decompressing Plugins, Themes, and WordPress update packages.
-
-
+### Required PHP Modules for the plugin
+- curl – Performs remote request operations.
+- fileinfo – Used to detect mimetype of file uploads.
+- imagick – Provides better image quality for media uploads. See WP_Image_Editor for details. Smarter image resizing (for smaller images) and PDF and thumbnail support, when Ghost Script is also available.
+- json – Used for communications with other servers.
 
 ### Features
 - Sync products from Fincon to Woocommerce
