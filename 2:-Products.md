@@ -1,8 +1,7 @@
 ### Product Settings and information
 
-```diff
-+ #### Sync Stock
-```
+#### Sync Stock
+
 Would you like to sync your stock from FINCON
 
 #### Validate Stock When Added To Cart
