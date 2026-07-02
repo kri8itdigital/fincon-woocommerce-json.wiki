@@ -1,19 +1,17 @@
-### Current Version: 2.0.5
+### Current Version: 2.6
 Connects your [Fincon](https://fincon.co.za/) accounting system JSON API to Woocommerce.
 
 ### Software
-- Wordpress [tested up to **5.7**]
-- Woocommerce [tested up to **5.1.0**]
+- Wordpress [tested up to **7.0**]
+- Woocommerce [tested up to **10.8.1**]
 - Fincon JSON API
 
 ### Hosting Requirements
-- PHP 7.4 or greater
-- MySQL 5.6 or greater OR MariaDB 10.1 or greater
+- PHP 8.0 or greater
 - Nginx or Apache with mod_rewrite module
 - HTTPS support
 
 ### Required PHP Modules for the plugin
-- curl – Performs remote request operations.
 - fileinfo – Used to detect mimetype of file uploads.
 - imagick – Provides better image quality for media uploads. See WP_Image_Editor for details. Smarter image resizing (for smaller images) and PDF and thumbnail support, when Ghost Script is also available.
 - json – Used for communications with other servers.
